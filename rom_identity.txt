@@ -1,0 +1,23 @@
+# ROM identity for Donkey Kong Country — the single source of truth.
+#
+# Read by the build (CMake generates snesrecomp_rom_identity.h from this
+# file), tools/regen.sh, and scripts/package_release.sh. A revision change
+# is made once, here.
+#
+# Format is `key = value`, one per line; `#` starts a comment. Digests are
+# of the bare headerless image. A 512-byte copier header (.smc) is stripped
+# by the host before verification, so headered and headerless copies of the
+# same dump both verify.
+
+display_name    = Donkey Kong Country
+rom_file        = DonkeyKongCountry.sfc
+expected_crc32  = 762af827
+expected_md5    =
+expected_sha1   =
+expected_sha256 = 628147468c3539283197f58f03b94df49758a332831857481ea9cc31645f0527
+rom_size        = 4194304
+mapping         = hirom
+region          = USA
+# What a mod package's [[target]] game_id must name to apply to this title
+# (snesrecomp/docs/MOD_PACKAGES.md). Stable across revisions on purpose.
+game_id         = donkeykongcountry-usa
